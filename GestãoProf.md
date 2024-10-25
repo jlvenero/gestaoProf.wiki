@@ -1,5 +1,3 @@
-# **GestãoProf Wiki**
-
 _Bem-vindo ao repositório da documentação do **GestãoProf**! Aqui, você encontrará informações essenciais sobre o sistema, incluindo fluxo de comunicação, casos de uso e histórias de usuário. Use as seções abaixo para se aprofundar em cada aspecto do projeto._
 
 ---
